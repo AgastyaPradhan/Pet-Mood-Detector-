@@ -1,0 +1,18 @@
+data/
+*.zip
+kaggle.json
+__pycache__/
+*.h5
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (optional)
+*.h5
+
+# OS files
+.DS_Store
+
